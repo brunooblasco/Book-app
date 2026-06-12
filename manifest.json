@@ -1,0 +1,16 @@
+{
+  "name": "Verano Lector",
+  "short_name": "Lector",
+  "description": "Tracker de lectura verano 2025",
+  "start_url": "/reading-tracker/",
+  "display": "standalone",
+  "background_color": "#0F0E17",
+  "theme_color": "#0F0E17",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
